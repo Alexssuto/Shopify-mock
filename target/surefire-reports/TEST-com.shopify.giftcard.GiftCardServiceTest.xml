@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="com.shopify.giftcard.GiftCardServiceTest" time="0.169" tests="15" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="21"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="java.class.path" value="C:\Users\15147\mock-shopify\Shopify-mock\target\test-classes;C:\Users\15147\mock-shopify\Shopify-mock\target\classes;C:\Users\15147\.m2\repository\org\junit\jupiter\junit-jupiter\5.10.2\junit-jupiter-5.10.2.jar;C:\Users\15147\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.10.2\junit-jupiter-api-5.10.2.jar;C:\Users\15147\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\15147\.m2\repository\org\junit\platform\junit-platform-commons\1.10.2\junit-platform-commons-1.10.2.jar;C:\Users\15147\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\15147\.m2\repository\org\junit\jupiter\junit-jupiter-params\5.10.2\junit-jupiter-params-5.10.2.jar;C:\Users\15147\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.10.2\junit-jupiter-engine-5.10.2.jar;C:\Users\15147\.m2\repository\org\junit\platform\junit-platform-engine\1.10.2\junit-platform-engine-1.10.2.jar;"/>
+    <property name="java.vm.vendor" value="Eclipse Adoptium"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://adoptium.net/"/>
+    <property name="user.timezone" value="America/Toronto"/>
+    <property name="os.name" value="Windows 11"/>
+    <property name="java.vm.specification.version" value="21"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="CA"/>
+    <property name="sun.boot.library.path" value="C:\Program Files\Eclipse Adoptium\jdk-21.0.13.10002-hotspot\bin"/>
+    <property name="sun.java.command" value="C:\Users\15147\AppData\Local\Temp\surefire1470328452737545591\surefirebooter-20261208140257315_3.jar C:\Users\15147\AppData\Local\Temp\surefire1470328452737545591 2026-12-08T14-02-57_054-jvmRun1 surefire-20261208140257315_1tmp surefire_0-20261208140257315_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="C:\Users\15147\mock-shopify\Shopify-mock\target\test-classes;C:\Users\15147\mock-shopify\Shopify-mock\target\classes;C:\Users\15147\.m2\repository\org\junit\jupiter\junit-jupiter\5.10.2\junit-jupiter-5.10.2.jar;C:\Users\15147\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.10.2\junit-jupiter-api-5.10.2.jar;C:\Users\15147\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\15147\.m2\repository\org\junit\platform\junit-platform-commons\1.10.2\junit-platform-commons-1.10.2.jar;C:\Users\15147\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\15147\.m2\repository\org\junit\jupiter\junit-jupiter-params\5.10.2\junit-jupiter-params-5.10.2.jar;C:\Users\15147\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.10.2\junit-jupiter-engine-5.10.2.jar;C:\Users\15147\.m2\repository\org\junit\platform\junit-platform-engine\1.10.2\junit-platform-engine-1.10.2.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\15147"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2026-11-17"/>
+    <property name="java.home" value="C:\Program Files\Eclipse Adoptium\jdk-21.0.13.10002-hotspot"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="C:\Users\15147\mock-shopify\Shopify-mock"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="surefire.real.class.path" value="C:\Users\15147\AppData\Local\Temp\surefire1470328452737545591\surefirebooter-20261208140257315_3.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="21.0.13.1+2-LTS"/>
+    <property name="user.name" value="15147"/>
+    <property name="stdout.encoding" value="Cp1252"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+    <property name="java.vendor.version" value="Temurin-21.0.13.1+2"/>
+    <property name="localRepository" value="C:\Users\15147\.m2\repository"/>
+    <property name="java.vendor.url.bug" value="https://github.com/adoptium/adoptium-support/issues"/>
+    <property name="java.io.tmpdir" value="C:\Users\15147\AppData\Local\Temp\"/>
+    <property name="java.version" value="21.0.13.1"/>
+    <property name="user.dir" value="C:\Users\15147\mock-shopify\Shopify-mock"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="native.encoding" value="Cp1252"/>
+    <property name="java.library.path" value="C:\Program Files\Eclipse Adoptium\jdk-21.0.13.10002-hotspot\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Program Files\Eclipse Adoptium\jdk-21.0.13.10002-hotspot\bin;C:\Program Files\Eclipse Adoptium\jdk-17.0.18.8-hotspot\bin;C:\Program Files\Eclipse Adoptium\jdk-21.0.13.10002-hotspot\\bin;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\NVIDIA Corporation\NVIDIA NvDLISR;C:\Program Files\dotnet\;C:\Program Files\Microsoft SQL Server\150\Tools\Binn\;C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\170\Tools\Binn\;C:\Program Files (x86)\Microsoft SQL Server\150\Tools\Binn\;C:\Program Files\Microsoft SQL Server\150\DTS\Binn\;C:\Program Files\Java\jdk-17.0.4.1;C:\Program Files\Gradle\Gradle 7.3\gradle-7.5.1\bin;C:\Program Files\Git\cmd;C:\ProgramData\DockerDesktop\version-bin;C:\Program Files\Spring CLI\spring-2.7.3\bin;C:\Program Files\Curl\curl-7.85.0-win64-mingw\bin;C:\Program Files\Jq;C:\Users\Maninder\AppData\Local\Programs\Python\Python39;C:\Users\15147\AppData\Local\Programs\Python\Python310;C:\Users\15147\AppData\Local\Programs\Python\Python310\Scripts;C:\Program Files\PuTTY\;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\Apache\Maven\bin;C:\jdk-24\bin;C:\Program Files\nodejs\;C:\Program Files\Docker\Docker\resources\bin;C:\Program Files\Eclipse Adoptium\jdk-17.0.18.8-hotspot\bin;C:\Program Files\Eclipse Adoptium\jdk-17.0.18.8-hotspot\bin;C:\Program Files\Eclipse Adoptium\jdk-17.0.18.8-hotspot\\bin;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\NVIDIA Corporation\NVIDIA NvDLISR;C:\Program Files\dotnet\;C:\Program Files\Microsoft SQL Server\150\Tools\Binn\;C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\170\Tools\Binn\;C:\Program Files (x86)\Microsoft SQL Server\150\Tools\Binn\;C:\Program Files\Microsoft SQL Server\150\DTS\Binn\;C:\Program Files\Java\jdk-17.0.4.1;C:\Program Files\Gradle\Gradle 7.3\gradle-7.5.1\bin;C:\Program Files\Git\cmd;C:\Program Files\Docker\Docker\resources\bin;C:\ProgramData\DockerDesktop\version-bin;C:\Program Files\Spring CLI\spring-2.7.3\bin;C:\Program Files\Curl\curl-7.85.0-win64-mingw\bin;C:\Program Files\Jq;C:\Users\Maninder\AppData\Local\Programs\Python\Python39;C:\Users\15147\AppData\Local\Programs\Python\Python310;C:\Users\15147\AppData\Local\Programs\Python\Python310\Scripts;C:\Program Files\PuTTY\;C:\Program Files\Apache\Maven\bin;C:\jdk-24\bin;C:\Program Files\nodejs\;C:\Users\15147\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\15147\AppData\Local\Programs\Python\Python311;C:\Program Files\nodejs;C:\Program Files\Git\mingw64\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Users\15147\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\15147\.local\bin;C:\Users\15147\AppData\Local\Programs\gh\bin;C:\Users\15147\AppData\Local\Programs\Microsoft VS Code\bin\copilot-shim;c:\Users\15147\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\debugCommand;C:\Users\15147\AppData\Local\Programs\Microsoft VS Code\bin\copilot-shim;."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="Cp1252"/>
+    <property name="java.vendor" value="Eclipse Adoptium"/>
+    <property name="java.vm.version" value="21.0.13.1+2-LTS"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="65.0"/>
+  </properties>
+  <testcase name="disableMarksCardInactive" classname="com.shopify.giftcard.GiftCardServiceTest" time="0.064"/>
+  <testcase name="redeemDisabledCardThrowsAndKeepsBalance" classname="com.shopify.giftcard.GiftCardServiceTest" time="0.003"/>
+  <testcase name="redeemNegativeOrderTotalThrows" classname="com.shopify.giftcard.GiftCardServiceTest" time="0.003"/>
+  <testcase name="redeemZeroOrderTotalThrows" classname="com.shopify.giftcard.GiftCardServiceTest" time="0.003"/>
+  <testcase name="redeemExactBalanceEmptiesCard" classname="com.shopify.giftcard.GiftCardServiceTest" time="0.001"/>
+  <testcase name="issueZeroBalanceThrows" classname="com.shopify.giftcard.GiftCardServiceTest" time="0.002"/>
+  <testcase name="issueReturnsIdAndSetsBalance" classname="com.shopify.giftcard.GiftCardServiceTest" time="0.002"/>
+  <testcase name="disableUnknownCardThrows" classname="com.shopify.giftcard.GiftCardServiceTest" time="0.003"/>
+  <testcase name="redeemEmptyCardThrows" classname="com.shopify.giftcard.GiftCardServiceTest" time="0.002"/>
+  <testcase name="redeemUnknownCardThrows" classname="com.shopify.giftcard.GiftCardServiceTest" time="0.003"/>
+  <testcase name="disableTwiceThrows" classname="com.shopify.giftcard.GiftCardServiceTest" time="0.002"/>
+  <testcase name="redeemFullPaymentReturnsZeroOwed" classname="com.shopify.giftcard.GiftCardServiceTest" time="0.001"/>
+  <testcase name="issueAssignsIncrementingIds" classname="com.shopify.giftcard.GiftCardServiceTest" time="0.001"/>
+  <testcase name="redeemPartialPaymentReturnsRemainder" classname="com.shopify.giftcard.GiftCardServiceTest" time="0.002"/>
+  <testcase name="issueNegativeBalanceThrows" classname="com.shopify.giftcard.GiftCardServiceTest" time="0.001"/>
+</testsuite>
